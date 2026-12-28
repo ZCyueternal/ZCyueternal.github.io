@@ -16,18 +16,6 @@ redirect_from:
 
 Education
 ------
-* M.S.: Shandong University (2022-2025)
-  * GPA: 89.65/100 (**Top 3**)
-  * Major: Artificial Intelligence
-  * Research topics: Machine Learning, especially Learning to Hash, Multi-modal Retrieval, Online Learning, Federated Learning, and Vision-Language model.
-  * Thesis: Research on Online Hashing for Streaming Data Retrieval (<span style="color: blue;">Outstanding Master’s Degree Thesis Award, Shandong Computer Federation</span>)
-* B.S.: University of Jinan (2018-2022)
-  * GPA: 90.61/100; 4.55/5.0 (**Top 3**)
-  * Major: Network Engineering
-  * Thesis: Research on Student Performance Prediction Based on Ensemble Learning (<span style="color: blue;">Outstanding Undergraduate Thesis Award</span>)
-
-Education
-------
 * **Ph.D. Student**, Harbin Institute of Technology, Shenzhen (2026–Present)
   * Major: Electronic Information
 * **M.S.**, Shandong University (2022–2025)
