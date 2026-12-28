@@ -31,10 +31,10 @@ Education
 * **Ph.D. Student**, Harbin Institute of Technology, Shenzhen (2026–Present)
   * Major: Electronic Information
 * **M.S.**, Shandong University (2022–2025)
-  * Major: Artificial Intelligence | GPA: 89.65/100 (**Top 3%**)
+  * Major: Artificial Intelligence \| GPA: 89.65/100 (**Top 3%**)
   * Thesis: *Research on Online Hashing for Streaming Data Retrieval* (**Outstanding Master's Thesis Award, Shandong Computer Federation**)
 * **B.S.**, University of Jinan (2018–2022)
-  * Major: Network Engineering | GPA: 90.61/100, 4.55/5.0 (**Top 3%**)
+  * Major: Network Engineering \| GPA: 90.61/100, 4.55/5.0 (**Top 3%**)
   * Thesis: *Research on Student Performance Prediction Based on Ensemble Learning* (**Outstanding Undergraduate Thesis Award**)
 
 
@@ -66,9 +66,9 @@ Teaching & Mentoring
 Awards
 ------
 * Excellent Camper, Autumn Camp, Zhongguancun Academy (2025)
-* Outstanding Master’s Thesis Award (“Inspur Rising Star Cup”), Shandong Computer Federation. (2025) *(28 recipients province-wide)
+* Outstanding Master’s Thesis Award (“Inspur Rising Star Cup”), Shandong Computer Federation. (2025) *(28 recipients province-wide)*
 * Outstanding Graduate, Shandong University (2025) *(山东大学优秀毕业生)*
-* Weichai Power Scholarship (2024) *(51 graduate students university-wide)*
+* Weichai Power Scholarship (2024) (51 graduate students university-wide)
 * Graduate First-Class Scholarship, Shandong University (2023, 2024)
 * Outstanding Graduate Student (All-Round Excellent/Merit Student) (2023, 2024)
 * Graduate Freshman Scholarship, Shandong University (2022)
