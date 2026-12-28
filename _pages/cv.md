@@ -26,6 +26,17 @@ Education
   * Major: Network Engineering
   * Thesis: Research on Student Performance Prediction Based on Ensemble Learning (<span style="color: blue;">Outstanding Undergraduate Thesis Award</span>)
 
+Education
+------
+* **Ph.D. Student**, Harbin Institute of Technology, Shenzhen (2026–Present)
+  * Major: Electronic Information
+* **M.S.**, Shandong University (2022–2025)
+  * Major: Artificial Intelligence | GPA: 89.65/100 (**Top 3%**)
+  * Thesis: *Research on Online Hashing for Streaming Data Retrieval* (**Outstanding Master's Thesis Award, Shandong Computer Federation**)
+* **B.S.**, University of Jinan (2018–2022)
+  * Major: Network Engineering | GPA: 90.61/100, 4.55/5.0 (**Top 3%**)
+  * Thesis: *Research on Student Performance Prediction Based on Ensemble Learning* (**Outstanding Undergraduate Thesis Award**)
+
 
 
 Work experience
@@ -44,55 +55,34 @@ Work experience
     * The dual-feature attention mechanism fuses optical remote sensing images and DSM elevation information using spatial and channel attention. Multi-level features are extracted through a pyramid attention mechanism to achieve precise segmentation.
 
 
-
-Teaching
+Teaching & Mentoring
 ------
+- **Teaching Assistant**, *Deep Learning*, instructed by Associate Prof. <a href="https://faculty.sdu.edu.cn/luoxin/zh_CN/index.htm">Xin Luo</a> *(Spring 2023)*
+- **Mentoring:**
+  - Junjie Peng, 2023.10–2025.06 (SDU → SYSU)
+  - Xuanmiao Mou, 2024.10–2025.06 (SDU → USTC)
 
-* Spring, 2023. TA in **Deep Learning**, instructed by Associate Professor <a href="https://faculty.sdu.edu.cn/luoxin/zh_CN/index.htm">Xin Luo</a>. 
-
-
-Mentoring
-------
-* Junjie Peng, 2023.10-2025.6. (SDU -> SYSU)
-* Xuanmiao Mou, 2024.10-2025.6. (SDU -> USTC)
 
 Awards
 ------
-* Excellent Camper of the Autumn Camp, Zhongguancun Academy (2025)
-* Outstanding Master’s Degree Thesis Award of the “Inspur Rising Star Cup”, Shandong Computer Federation. (2025) (山东计算机学会“浪潮新星杯”优秀硕士学位论文奖, <span style="color: blue;">Only 28 recipients selected, 2025</span>)
-* Outstanding Graduate, Shandong University (2025) (<span style="color: blue;">山东大学优秀毕业生</span>)
-* Weichai Power Scholarship (2024) (潍柴动力奖学金, <span style="color: blue;">51 graduated students in SDU, 2024</span>)
+* Excellent Camper, Autumn Camp, Zhongguancun Academy (2025)
+* Outstanding Master’s Thesis Award (“Inspur Rising Star Cup”), Shandong Computer Federation. (2025) *(28 recipients province-wide)
+* Outstanding Graduate, Shandong University (2025) *(山东大学优秀毕业生)*
+* Weichai Power Scholarship (2024) *(51 graduate students university-wide)*
 * Graduate First-Class Scholarship, Shandong University (2023, 2024)
-* Outstanding Graduate Student (All-Round Excellent/Merit Student) (2023, 2024) (<span style="color: blue;">山东大学优秀研究生/三好学生</span>)
+* Outstanding Graduate Student (All-Round Excellent/Merit Student) (2023, 2024)
 * Graduate Freshman Scholarship, Shandong University (2022)
 * Outstanding Undergraduate Thesis Award, University of Jinan (2022)
 * Undergraduate First-Class Scholarship, University of Jinan (2019-2021)
 
 
-Services & Leadership
+
+Academic Services & Leadership
 ------
-* Reviewer for journals
-  * ACM Transactions on Multimedia Computing, Communications, and Applications (**ACM TOMM**)
-  * Applied Intelligence
-  * International Journal of Machine Learning and Cybernetics (IJMLC)
-
-
-* Reviewer for conferences
-  * ACM International Conference on Multimedia (**ACM MM**) 2024-2026 - Reviewer
-  * AAAI Conference on Artificial Intelligence (**AAAI**) 2027 - Reviewer
-  * ACM SIGKDD Conference on Knowledge Discovery and Data Mining(**KDD**) 2025-2027 - Reviewer
-  * The IEEE International Conference on Multimedia & Expo (**ICME**) 2023 - Reviewer
-  * European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (**ECML-PKDD**) 2023 - Reviewer
-  * International Joint Conference on Neural Networks (**IJCNN**) 2025, 2027 - Reviewer
-  * ACM Multimedia Asia Conference (**MM Asia**) 2025 - Reviewer
-  * The Pacific-Asia Conference on Knowledge Discovery and Data Mining (**PAKDD**) 2023 - Reviewer
-
-
+* **Journal Reviewer:** ACM TOMM
+* **Conference Reviewer:** ACM MM (2024–2027), KDD (2025–2027), AAAI (2027), ICME (2023)
 
 Skills
 ------
-* **Python**, **Pytorch**
-* **Matlab**, **Java**
-* COBOL
-* Latex, Shell, Vim, Draw.io, Git, **ChatGPT**
-
+- **Languages & Frameworks:** Python, PyTorch, MATLAB, Java
+- **Tools:** LaTeX, Git, Shell, Vim
